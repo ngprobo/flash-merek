@@ -452,7 +452,7 @@ function betaV(){if(!S.bt||S.bt.r!=S.role)S.bt={r:S.role,i:0,a:{fitur:[]}};var k
  return '<div class="prog"><i style="width:'+((i+1)/n*100)+'%"></i></div>'+hdr('Versi Beta · '+(i+1)+'/'+n,back)+'<div class="sc">'+badge+c.h+'</div><div class="ft">'+btn+'</div>'}
 
 /* ===== Demand Hub (Google Sheets via Apps Script) ===== */
-var HUB_API='https://script.google.com/macros/s/AKfycbwS2WZ7oBhPwd9ypchefDbMJdLfEy1ciQaVo-ewxzsJGNOXdhAIDHiuKSU62YWMajbacw/exec';  // ← tempel Web app URL Apps Script Demand Hub di sini
+var HUB_API='https://script.google.com/macros/s/AKfycbzh9SHnZtFw2ijS1xL35swysbtdD6gxu2GuFInPF8Wb5VmjJmiaQc9K_C36ggpggtOG8w/exec';  // ← tempel Web app URL Apps Script Demand Hub di sini
 var HUB_SESI=(function(){try{var k='fm_sesi',v=sessionStorage.getItem(k);if(!v){v='s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);sessionStorage.setItem(k,v)}return v}catch(e){return 's'+Date.now().toString(36)}})();
 var HUB_SUMBER=(function(){try{var q=new URLSearchParams(location.search);return q.get('utm_source')||q.get('ref')||document.referrer||'langsung'}catch(e){return ''}})();
 function hub(event,data,kontak){if(!HUB_API)return;kontak=kontak||{};
